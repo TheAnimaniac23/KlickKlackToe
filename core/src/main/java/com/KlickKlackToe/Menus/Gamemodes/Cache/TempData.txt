@@ -1,0 +1,10 @@
+// Format reference:
+
+red tiles: <list of red owned tiles>
+blue tiles: <list of blue tiles owned>
+active player: <red or blue>
+turn number: <turn number>
+
+// this file should wipe itself and reload when the player opens the Info menu.
+
+unless i can store this inside of the mainloop... which is possible.
